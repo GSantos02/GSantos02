@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">Gabriel dos Santos</h1>
 
-<!--
-**GSantos02/GSantos02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🎓 Estudante de Ciência da Computação <br>
+💻 Desenvolvendo projetos e explorando conceitos através do código <br>
+🚀 Em busca de uma oportunidade de <b>estágio em desenvolvimento back-end</b>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Conecte-se comigo
+
+<p align="center">
+<a href="https://www.linkedin.com/in/gabriel-dos-santos-34484120a/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
+</a>
+</p>
+
+---
+
+## 🚀 Tecnologias e Ferramentas
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,cs,html,css,js&perline=5"/>
+</p>
+
+---
+
+## 📜 Certificados
+
+📌 Em atualização...
+
+---
+
+<p align="center">
+💡 Sempre aprendendo novas tecnologias e desenvolvendo projetos.
+</p>
